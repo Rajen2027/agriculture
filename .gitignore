@@ -1,0 +1,13 @@
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+uploads/
+models/
+*.db
+.env
+
+.vscode/

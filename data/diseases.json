@@ -1,0 +1,12 @@
+[
+    {
+        "crop":"Tomato",
+        "disease":"Yellow Leaves",
+        "solution":"Possible nutrient deficiency. Contact nearest KVK."
+    },
+    {
+        "crop":"Rice",
+        "disease":"Brown Spot",
+        "solution":"Follow approved disease management guidelines."
+    }
+]

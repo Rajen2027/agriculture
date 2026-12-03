@@ -1,0 +1,15 @@
+body {
+    background-color: #f5f7fa;
+}
+
+.main {
+    padding: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}

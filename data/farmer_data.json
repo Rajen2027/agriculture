@@ -1,0 +1,122 @@
+[
+  {
+    "question": "My tomato leaves are turning yellow",
+    "crop": "Tomato",
+    "category": "Disease",
+    "answer": "Yellow leaves may indicate nutrient deficiency. Please contact your nearest KVK."
+  },
+  {
+    "question": "Rice plants have insects",
+    "crop": "Rice",
+    "category": "Pest",
+    "answer": "Use government-approved pest management practices."
+  },
+  {
+    "question": "How to irrigate wheat",
+    "crop": "Wheat",
+    "category": "Irrigation",
+    "answer": "Irrigate according to the crop growth stage."
+  },
+  {
+    "question": "Potato leaves have black spots",
+    "crop": "Potato",
+    "category": "Disease",
+    "answer": "Black spots may indicate fungal disease. Contact your nearest KVK."
+  },
+  {
+    "question": "Cotton plants have worms",
+    "crop": "Cotton",
+    "category": "Pest",
+    "answer": "Inspect the crop and follow approved pest management guidelines."
+  },
+  {
+    "question": "How much water does sugarcane need",
+    "crop": "Sugarcane",
+    "category": "Irrigation",
+    "answer": "Provide irrigation according to the crop stage."
+  },
+  {
+    "question": "Which fertilizer is good for rice",
+    "crop": "Rice",
+    "category": "Fertilizer",
+    "answer": "Use fertilizer based on soil testing."
+  },
+  {
+    "question": "How to apply urea in wheat",
+    "crop": "Wheat",
+    "category": "Fertilizer",
+    "answer": "Apply urea according to agricultural recommendations."
+  },
+  {
+    "question": "What is PM Kisan scheme",
+    "crop": "General",
+    "category": "Government Scheme",
+    "answer": "PM-KISAN provides income support to eligible farmers."
+  },
+  {
+    "question": "My rice leaves are drying",
+    "crop": "Rice",
+    "category": "Disease",
+    "answer": "Leaf drying may have multiple causes. Contact the nearest KVK."
+  },
+  {
+    "question": "Tomato fruits are cracking",
+    "crop": "Tomato",
+    "category": "Disease",
+    "answer": "Maintain regular irrigation and avoid sudden moisture changes."
+  },
+  {
+    "question": "Rice leaves have brown spots",
+    "crop": "Rice",
+    "category": "Disease",
+    "answer": "Brown spot may be a fungal disease. Consult local experts."
+  },
+  {
+    "question": "How to control aphids in cotton",
+    "crop": "Cotton",
+    "category": "Pest",
+    "answer": "Use approved integrated pest management methods."
+  },
+  {
+    "question": "Best season for wheat",
+    "crop": "Wheat",
+    "category": "General",
+    "answer": "Wheat is generally grown during the Rabi season."
+  },
+  {
+    "question": "Best season for rice",
+    "crop": "Rice",
+    "category": "General",
+    "answer": "Rice is mainly cultivated during the Kharif season."
+  },
+  {
+    "question": "What is drip irrigation",
+    "crop": "General",
+    "category": "Irrigation",
+    "answer": "Drip irrigation supplies water directly to plant roots."
+  },
+  {
+    "question": "How to improve soil fertility",
+    "crop": "General",
+    "category": "Soil",
+    "answer": "Use organic matter, crop rotation, and soil-test-based fertilizer application."
+  },
+  {
+    "question": "Symptoms of nitrogen deficiency",
+    "crop": "General",
+    "category": "Fertilizer",
+    "answer": "Nitrogen deficiency often causes yellowing of older leaves."
+  },
+  {
+    "question": "How to prevent crop diseases",
+    "crop": "General",
+    "category": "Disease",
+    "answer": "Use disease-free seeds, crop rotation, and proper field sanitation."
+  },
+  {
+    "question": "What is PMFBY",
+    "crop": "General",
+    "category": "Government Scheme",
+    "answer": "PMFBY is a crop insurance scheme for farmers."
+  }
+]
