@@ -11,3 +11,6 @@ SpeechRecognition
 edge-tts
 python-dotenv
 pandas
+transformers
+torch
+sentencepiece
