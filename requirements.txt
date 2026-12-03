@@ -1,4 +1,4 @@
-streamlit
+streamlit>=1.40.0
 numpy==2.2.6
 matplotlib
 pillow
@@ -10,3 +10,4 @@ scikit-learn
 SpeechRecognition
 edge-tts
 python-dotenv
+pandas
