@@ -3,16 +3,17 @@ import numpy as np
 
 try:
     import tensorflow as tf
-except ModuleNotFoundError:
+except Exception:
     tf = None
-    image = None
 
 MODEL_PATH = "model/crop_model.keras"
+model = None
 
 if tf is not None and os.path.exists(MODEL_PATH):
-    model = tf.keras.models.load_model(MODEL_PATH)
-else:
-    model = None
+    try:
+        model = tf.keras.models.load_model(MODEL_PATH)
+    except Exception:
+        model = None
 
 CLASS_NAMES = [
     "Rice",
@@ -24,7 +25,7 @@ CLASS_NAMES = [
 
 def detect_crop(image_path):
     if tf is None:
-        return "TensorFlow is not installed."
+        return "Crop Detection Unavailable (TensorFlow not installed)"
 
     if model is None:
         return "Crop Model Not Found"
